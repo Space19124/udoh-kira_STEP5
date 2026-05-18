@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <title>step5-test</title>
+        <style>
+            #background{
+                background-color:white;
+            }
+        </style>
+    </head>
+    <body id="backgruond">
+        <header>
+            <h1>step5_Test</h1>
+            <ul>
+                <li><a href="#section1"> 設問１</a></li>
+                <li><a href="#section2"> 設問２</a></li>
+                <li><a href="#section3"> 設問３</a></li>
+                <li><a href="#section4"> 設問４・設問５</a></li>
+                <li><a href="#section5"> 設問６</a></li>
+                <li><a href="#section6"> 設問７</a></li>
+            </ul>
+        </header>
+        <h2 id="section2">設問１</h2>
+        <input type="text" id="text" name="text">
+        <button onclick="textContent" id="button">表示</button>
+        <p id="output"></p>
+        <script src="step5_test1.js"></script>
+        <h2>設問２</h2>
+        <button id="button2">背景色の変更</button>
+        <script src="step5_test2.js"></script>
+        <h2 id="section3">設問３</h2>
+        <button id="button3">表示</button>
+        <script src="step5_test3.js"></script>
+        <style>
+            #button3{
+                background-color:white;
+                color:black;
+                border:2px solid grey;
+                border-radius:4px;
+            }
+            #button3:hover{
+                background-color:rgb(199, 199, 199);
+            }
+        </style>
+        <h2 id="section4">設問４・設問５</h2>
+        <div class="controls">
+            <input type="text" id="inputText"><br>
+            <button id="button4">表示</button>
+            <style>.hidden{display:none;}</style>
+            <div>追加回数：<span id="counter">0</span></div>
+        </div>
+        <table>
+          <thead>
+            <tr>
+                <th>テキスト</th>
+                <th>操作</th>
+            </tr>
+          </thead>
+          <tbody id="table-body">
+
+          </tbody>
+        </table>
+        <script src="step5_test4.5.js"></script>
+        <h2 id="section5">設問６</h2>
+        <div class="controls1">
+            <input type="text" id="input"><br>
+            <button id="button5">表示</button>
+            <div>表示数：<span id="counter1">0</span></div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>テキスト</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body1">
+
+                </tbody>
+            </table>
+            <script src="step5_test6.js"></script>
+        </div>
+        <h2 id="section6">設問７</h2>
+
+        <div class="gauge">
+            <div class="step active" id="step1">1</div>
+            <div class="step" id="step2">2</div>
+            <div class="step" id="step3">3</div>
+            <div class="step" id="step4">4</div>
+            <div class="step" id="step5">5</div>
+        </div>
+        <div class="counter-display">
+            ループ回数：<span id="loop-count">0</span>回
+        </div>
+
+        <button id="start-btn">スタート</button>
+        <script src="step5_test7.js"></script>
+        
+    </body>
+</html>
