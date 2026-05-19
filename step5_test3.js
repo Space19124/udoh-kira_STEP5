@@ -1,20 +1,20 @@
 let button3 = document.getElementById("button3");
+let output1 = document.getElementById("output1");
 
 let running = false;
 
 button3.addEventListener("click",function changeStyle(){
     if(running){
-        button3.style.color = "black";
-        button3.style.backgroundColor = "white";
-        button3.style.borderColor = "grey";
+        output1.textContent = "";
+        output1.style.color = "black";
+        output1.style.backgroundColor = "white";
         running = false;
     } else {
+        output1.textContent = "Warning";
         let color = "red";
-        button3.style.color = color;
-        let border = "red";
-        button3.style.borderColor = border;
+        output1.style.color = color;
         let background = "yellow";
-        button3.style.backgroundColor = background;
+        output1.style.backgroundColor = background;
         running = true;
     }
 })

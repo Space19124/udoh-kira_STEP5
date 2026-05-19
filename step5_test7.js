@@ -9,7 +9,7 @@ let timerId1 = null;//タイマーのID
 let isRunning = false;//動いているかどうかのフラグ
 
 //画面の「アクティブな数字●」を更新する関数
-function updateDisplay(){
+const updateDisplay = function (){
     //一度すべてのマスの色（activeクラス）を消す
     for (let i =1;i <= 5;i++){
         document.getElementById(`step${i}`).classList.remove("active")
@@ -44,16 +44,9 @@ function nextStep(){
 
 }
 
-//ボタンを押したときの動き
-startBtn.addEventListener("click",()=>{
-    if (isRunning){
-        //動いているときは止める
-        clearInterval(timerId1);
-        startBtn.textContent ="スタート";
-        isRunning = false;
-    } else {
-        timerId1 = setInterval(nextStep,300);
-        startBtn.textContent = "ストップ";
-        isRunning = true;
-    }
-});
+window.onload = function (){
+    updateDisplay();
+
+    timerId1 = setInterval(nextStep,300);
+}
+
