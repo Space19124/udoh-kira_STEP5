@@ -21,6 +21,9 @@ function updateDisplay(){
     loopCountSpan.textContent = loopCount;
 }
 
+
+
+
 //1ステップで進む処理
 function nextStep(){
     //5に達したら、次は下がる（左へ戻る）
@@ -37,13 +40,15 @@ function nextStep(){
 
     updateDisplay();
 
+    console.log(`現在の位置：${currentNumber}`);
+
 }
 
 //ボタンを押したときの動き
 startBtn.addEventListener("click",()=>{
     if (isRunning){
         //動いているときは止める
-        clearInterval(timerId);
+        clearInterval(timerId1);
         startBtn.textContent ="スタート";
         isRunning = false;
     } else {
